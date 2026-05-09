@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Data lives on HuggingFace, never in this repo
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.obj
+*.glb
+*.ply
+*.stl
+*.csv
+*.log
+*.tar.gz
+*.tar
+*.zip
+
+# Phase result directories — large checkpoints + meshes live on HF
+phase*_results/
+data/
+multiview/
+renders/
+samples/
+reconstructions/
+checkpoints/
+inferred*/
+altview/
+ood/
+patch_grids*/
+
+# Caches
+_hf_cache/
+_hf_metadata_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Whitelist docs figures (small README/thesis images)

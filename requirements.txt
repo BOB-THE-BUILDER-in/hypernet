@@ -1,0 +1,18 @@
+# Core
+torch>=2.1.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 3D
+trimesh>=4.0.0
+scikit-image>=0.22.0
+pyrender>=0.1.45
+Pillow>=10.0.0
+
+# ML / image features
+transformers>=4.36.0
+
+# Tooling
+huggingface_hub>=0.20.0
+tqdm>=4.66.0
+matplotlib>=3.7.0
