@@ -258,6 +258,8 @@ hypernet/
 
 This repo is an honest snapshot of an in-progress research project. Phases were added iteratively as ideas were tested. Code style varies. Some scripts are from a prior project (Topic 03) and use slightly different conventions than later phases. Phases import each other across the directory tree.
 
+The Topic 03 work (per-shape SIREN decoders, per-layer hypernetworks on a 100-shape pilot) is archived as a separate dataset: [**hypernet-prior-topic03**](https://huggingface.co/datasets/bobthebuilderinternational/hypernet-prior-topic03) on HuggingFace.
+
 If you just want to use the working pipeline without installing anything, the [**HuggingFace Space**](https://huggingface.co/spaces/bobthebuilderinternational/image-to-3d-deepsdf) lets you run inference in the browser.
 
 ## Citation
