@@ -2,9 +2,11 @@
 
 A complete record of a multi-month image-to-3D research project. Twelve experimental phases trace the path from per-shape neural-network weight prediction (which fails informatively at small data scale) to a working DeepSDF + image-conditioned latent diffusion pipeline.
 
-> **Just want to use the working pipeline?** See the dedicated companion repo: [**image-to-3d-deepsdf**](https://github.com/BOB-THE-BUILDER-in/image-to-3d-deepsdf). That repo is a clean, self-contained extraction of just phase 11 + phase 12. *This* repo is the full research archive — failed experiments, ablations, and all.
+> **Try the working pipeline live:** [**HuggingFace Space**](https://huggingface.co/spaces/bobthebuilderinternational/image-to-3d-deepsdf) — upload 1-8 images of an object, get a 3D mesh back. No install needed.
 >
 > **Full technical write-up:** see [`docs/thesis.docx`](./docs/thesis.docx) — 30-page report with figures, tables, and quantitative diagnostics.
+>
+> **Dataset:** [bobthebuilderinternational/hypernet-image-to-3d-data](https://huggingface.co/datasets/bobthebuilderinternational/hypernet-image-to-3d-data) on HuggingFace (4,127 files, 26 GB — meshes, SDF samples, multi-view tarballs, DINOv2 features, all checkpoints).
 
 ---
 
@@ -215,7 +217,7 @@ python -m phase12_image_to_latent.step_40_infer_obj \
     --K 8
 ```
 
-For a cleaner, polished version of just the working pipeline, see the companion repo [**image-to-3d-deepsdf**](https://github.com/BOB-THE-BUILDER-in/image-to-3d-deepsdf).
+For a no-install demo of just the working pipeline, see the [**HuggingFace Space**](https://huggingface.co/spaces/bobthebuilderinternational/image-to-3d-deepsdf).
 
 ## Repository structure
 
@@ -256,7 +258,7 @@ hypernet/
 
 This repo is an honest snapshot of an in-progress research project. Phases were added iteratively as ideas were tested. Code style varies. Some scripts are from a prior project (Topic 03) and use slightly different conventions than later phases. Phases import each other across the directory tree.
 
-The companion repo [**image-to-3d-deepsdf**](https://github.com/BOB-THE-BUILDER-in/image-to-3d-deepsdf) provides the cleaned-up, self-contained version of just the working pipeline (phase 11 + 12).
+If you just want to use the working pipeline without installing anything, the [**HuggingFace Space**](https://huggingface.co/spaces/bobthebuilderinternational/image-to-3d-deepsdf) lets you run inference in the browser.
 
 ## Citation
 
